@@ -1,0 +1,5 @@
+CompileFlags:
+  Add: ["-I/Users/sebas/.silabs/slt/installs/conan/p/gcc-af360b79bab9e3/p/arm-none-eabi/include", "-Wno-error=format", "-Wno-format"]
+  CompilationDatabase: "cmake_gcc/build"
+  # Remove: -f*
+  

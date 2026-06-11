@@ -1,0 +1,7 @@
+cmake_gcc/build
+cmake_gcc/CMakeFiles
+autogen
+
+.DS_Store
+.vscode
+.uceditor
